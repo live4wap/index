@@ -28,10 +28,10 @@
 "logo":"https://yt3.googleusercontent.com/ytc/AIdro_lKULdxBE4H3HJlomG_vs3XMDk6FnCQA6zgO0EVZH5Kvg=s900-c-k-c0x00ffffff-no-rj",
     "player": "player0", 
     "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/jhd", 
-    "dataSource": "https://sonujson-v3.pages.dev/Data/sports.json", 
+    "dataSource": "", 
     "matchRule": "url", 
     "findRule": "cookie",
-    "streamTemplate": ""
+    "streamTemplate": "https://tv4wav1.pages.dev?id=${id}"
   },
   { 
     "name": "SONYLIV", 
@@ -41,7 +41,7 @@
     "dataSource": "", 
     "matchRule": "id", 
     "findRule": "",
-    "streamTemplate": "https://crickcast-fam.pages.dev/api/proxy?u=https://cloudplay-sonyliv.pages.dev/${id2}.m3u8"
+    "streamTemplate": "https://tv4wav1.pages.dev/s.html?id=${id}"
   },
 
 { 
@@ -82,53 +82,9 @@
     "findRule": "url",
 "proxy":""},
 
-{ 
-    "name": "ROARZONE ", 
-"logo":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRioBpUSJHXahqQyRmRJR0VB03DphphAFmdDZdKn70khQ&s=10",
-    "player": "player4", 
-    "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/aynahd", 
-    "dataSource": "", 
-    "matchRule": "id", 
-    "findRule": "id",
-"proxy":"",
-    "streamTemplate": "https://rlive.freepage.cc/Ayna/stream.php?id=${id}&e=.m3u8&i=2"
-  },
-
-
-{ 
-    "name": "CRICKET M3U8", 
-"logo":"https://blogger.googleusercontent.com/img/a/AVvXsEg1Hlqgi5-ZqvSdFtLai34RcTILrNU7Rq-LXitJamN_VGYAWTqQvlT_gERipA3h0Um0LuTSMtglkWwtgZA9CoyiZSuXZMVs--m6Tt4xKWZflU_zVnFRn7bQNK5gLoyMq01NX2vDpxd9Zma4PW7fp4i61qxMZlaVWUB2BRAGd2ytKtwz3MvQo1qNhWk5qYTN",
-    "player": "player4", 
-    "jsonList": "https://raw.githubusercontent.com/Tvwap/links/refs/heads/main/cricketm3u8", 
-    "dataSource": "", 
-    "matchRule": "id", 
-    "findRule": "url",
-    "proxy": "",
-    "streamTemplate": ""
-  },
-{ 
-    "name": "CRICKET MPD", 
-"logo":"https://blogger.googleusercontent.com/img/a/AVvXsEg1xq5QhjdhpmS0vKGvi89d6UZG0RIU30k-WARhVAmZQw8APIAjy2m0qDtkRj-vQyyuYkkLmyyjAO5F_wRRFvy5fRj03CyE38sWYhvH8xsj9eYMDdvnVz3eEe7DuWqzaa-9a6aKI6oJDBsI1uXjPAngusGHHS5O4dgbjNkMwpVZQrR64v4Rgc6eWlXwkII6",
-    "player": "player0", 
-    "jsonList": "https://raw.githubusercontent.com/Tvwap/links/refs/heads/main/cricketmpd", 
-    "dataSource": "", 
-    "matchRule": "name", 
-    "findRule": "url",
-    "streamTemplate": ""
-  },
 
 
 
-  { 
-    "name": "KHEL", 
-"logo":"https://blogger.googleusercontent.com/img/a/AVvXsEixfWlxkdpAackOA8CCQODGA-SvNNv7p0fAftpWCbIqldG5Ko6s_EdjSfGPI1RJ_ePMNh6HJ_sXmPl4sOMTC5ZmJpOXBFPc4h2W2MltlevlHNjYBxlGi81TlrPzy0fO0oBh6h8EcFuIorXhdkQ3zq7auWKmYE_M69hx5yPm-CzHgAnfSJpFTvMlhagfxGiK",
-    "player": "player6", 
-    "jsonList": "https://raw.githubusercontent.com/Tvwap/links/refs/heads/main/khel", 
-    "dataSource": "", 
-    "matchRule": "id", 
-    "findRule": "",
-    "streamTemplate": ""
-  },
   
 { 
     "name": "SPORTS", 
