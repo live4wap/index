@@ -26,7 +26,7 @@
   { 
     "name": "JIOHD", 
 "logo":"https://yt3.googleusercontent.com/ytc/AIdro_lKULdxBE4H3HJlomG_vs3XMDk6FnCQA6zgO0EVZH5Kvg=s900-c-k-c0x00ffffff-no-rj",
-    "player": "player0", 
+    "player": "player6", 
     "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/jhd", 
     "dataSource": "", 
     "matchRule": "url", 
@@ -36,7 +36,7 @@
   { 
     "name": "SONYLIV", 
 "logo":"https://upload.wikimedia.org/wikipedia/commons/f/f7/SonyLIV_2020.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-    "player": "player2", 
+    "player": "player6", 
     "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/sy", 
     "dataSource": "", 
     "matchRule": "id", 
