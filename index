@@ -41,7 +41,7 @@
     "dataSource": "", 
     "matchRule": "id", 
     "findRule": "",
-    "streamTemplate": "https://tv4wav1.pages.dev/s.html?id=${id}"
+    "streamTemplate": "https://tv4wav1.pages.dev/s?id=${id}"
   },
 
 { 
