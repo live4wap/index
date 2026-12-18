@@ -3,13 +3,26 @@
 { 
     "name": "LIVE MATCH", 
 "logo":"https://img.magnific.com/premium-vector/football-game-sport-tv-channel-logo-design_106330-335.jpg",
-    "player": "player1", 
+    "player": "player6", 
     "jsonList": "", 
     "dataSource": "", 
     "matchRule": "name", 
     "findRule": "url",
     "streamTemplate": "https://tv4wap.wapka.site"
   },
+
+
+{ 
+    "name": "ALL COUNTRY IPTV", 
+"logo":"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCfjcpGmG-4YSvTxro5D82nzbkNe-MNgHE5dB4qdr4ex3M6wz-H0mgiauA-MbYjL18aGzTftJPRNK-CW7lQidiFQujcm9qqc0sHujBQwS46jJSXloate1cYTMvSSlbP1Gh8E0pWlxzf5njWP-pg6HcRflhAq3zqlu4TWbZndpPj3_OW0bBItcKLDfvbzVG/s1600/1000145432.png",
+    "player": "player6", 
+    "jsonList": "", 
+    "dataSource": "", 
+    "matchRule": "name", 
+    "findRule": "url",
+    "streamTemplate": "https://tv4wav.pages.dev"
+  },
+
 
   { 
     "name": "DD FREE DTH", 
