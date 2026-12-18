@@ -1,5 +1,16 @@
 [
 
+{ 
+    "name": "LIVE MATCH", 
+"logo":"https://img.magnific.com/premium-vector/football-game-sport-tv-channel-logo-design_106330-335.jpg",
+    "player": "player1", 
+    "jsonList": "", 
+    "dataSource": "", 
+    "matchRule": "name", 
+    "findRule": "url",
+    "streamTemplate": "https://tv4wav.pages.dev"
+  },
+
   { 
     "name": "DD FREE DTH", 
     "logo":"https://upload.wikimedia.org/wikipedia/hi/e/e3/Logo_of_DD_Free_Dish.jpg?utm_source=hi.wikipedia.org&utm_campaign=index&utm_content=original",
@@ -44,17 +55,7 @@
     "streamTemplate": "https://tv4wav1.pages.dev/s?id=${id}"
   },
 
-{ 
-    "name": "CRICHD", 
-"logo":"https://m.media-amazon.com/images/I/21h60OobgjL.jpg",
-    "player": "player2", 
-    "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/c", 
-    "dataSource": "https://raw.githubusercontent.com/abusaeeidx/CricHd-playlists-Auto-Update-permanent/refs/heads/main/ALL.m3u", 
-    "matchRule": "id", 
-    "findRule": "url",
-    "proxy": "https://cz-pli2.hridoytv-dish.workers.dev/proxy/",
-    "streamTemplate": ""
-  },
+
 
 
   
@@ -82,19 +83,20 @@
     "findRule": "url",
 "proxy":""},
 
-
+{ 
+    "name": "CRICHD", 
+"logo":"https://m.media-amazon.com/images/I/21h60OobgjL.jpg",
+    "player": "player2", 
+    "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/c", 
+    "dataSource": "https://raw.githubusercontent.com/abusaeeidx/CricHd-playlists-Auto-Update-permanent/refs/heads/main/ALL.m3u", 
+    "matchRule": "id", 
+    "findRule": "url",
+    "proxy": "https://cz-pli2.hridoytv-dish.workers.dev/proxy/",
+    "streamTemplate": ""
+  }
 
 
   
-{ 
-    "name": "SPORTS", 
-"logo":"https://img.magnific.com/premium-vector/football-game-sport-tv-channel-logo-design_106330-335.jpg",
-    "player": "player1", 
-    "jsonList": "https://raw.githubusercontent.com/Tvwap/links/refs/heads/main/sports", 
-    "dataSource": "", 
-    "matchRule": "name", 
-    "findRule": "url",
-    "streamTemplate": ""
-  }
+
   
 ]
