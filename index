@@ -27,7 +27,7 @@
     "name": "TATASKY", 
 "logo":"https://cdn.smartads.in/images/product/television/TATA-Sky.png",
     "player": "player6", 
-    "jsonList": "", 
+    "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/bd", 
     "dataSource": "", 
     "matchRule": "name", 
     "findRule": "url",
