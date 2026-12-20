@@ -23,6 +23,16 @@
     "streamTemplate": "https://tv4wav.pages.dev"
   },
 
+{ 
+    "name": "TATASKY", 
+"logo":"https://cdn.smartads.in/images/product/television/TATA-Sky.png",
+    "player": "player6", 
+    "jsonList": "", 
+    "dataSource": "", 
+    "matchRule": "name", 
+    "findRule": "url",
+    "streamTemplate": "https://waptv.wapka.site/?id=${id}"
+  },
 
   { 
     "name": "DD FREE DTH", 
@@ -86,15 +96,7 @@
     "findRule": "full",
     "streamTemplate": ""
   },
-{ 
-    "name": "TOFFEE",
-"logo":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWwoQVZVaf98Yqo6IUOinX7B-DtvN1zI2BMSszV20GiqWJufuM2DhzPZmf&s=10",
-"player": "player4", 
-"jsonList":"https://raw.githubusercontent.com/live4wap/links/refs/heads/main/t", 
-    "dataSource": "", 
-    "matchRule": "id", 
-    "findRule": "url",
-"proxy":""},
+
 
 { 
     "name": "CRICHD", 
