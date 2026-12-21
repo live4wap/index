@@ -110,6 +110,18 @@
     "streamTemplate": ""
   }
 
+,
+
+{ 
+    "name": "PAK IPTV", 
+"logo":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-fukaSSSIXUawPDu8_Ae5-i28VBJoHW2Ws9MQoJluKg&s=10",
+    "player": "player6", 
+    "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/paktv", 
+    "dataSource": "", 
+    "matchRule": "name", 
+    "findRule": "url",
+    "streamTemplate": ""
+  },
 
   
 
