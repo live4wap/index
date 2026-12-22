@@ -102,7 +102,7 @@
     "name": "CRICHD", 
 "logo":"https://m.media-amazon.com/images/I/21h60OobgjL.jpg",
     "player": "player2", 
-    "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/c", 
+    "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/sports", 
     "dataSource": "https://raw.githubusercontent.com/abusaeeidx/CricHd-playlists-Auto-Update-permanent/refs/heads/main/ALL.m3u", 
     "matchRule": "id", 
     "findRule": "url",
