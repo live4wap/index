@@ -101,7 +101,7 @@
 { 
     "name": "CRICHD", 
 "logo":"https://m.media-amazon.com/images/I/21h60OobgjL.jpg",
-    "player": "player2", 
+    "player": "player6", 
     "jsonList": "https://raw.githubusercontent.com/live4wap/links/refs/heads/main/sports", 
     "dataSource": "", 
     "matchRule": "id", 
